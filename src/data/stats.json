@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T00:03:59.133Z",
+  "generated_at": "2026-12-12T00:03:52.858Z",
   "user": {
     "login": "strawgate",
     "name": "Bill Easton",
@@ -18,12 +18,12 @@
       "full_name": "PrefectHQ/fastmcp",
       "name": "fastmcp",
       "description": "🚀 The fast, Pythonic way to build MCP servers and clients.",
-      "stars": 28938,
-      "forks": 2719,
-      "open_issues": 96,
-      "open_prs": 87,
+      "stars": 28946,
+      "forks": 2724,
+      "open_issues": 94,
+      "open_prs": 83,
       "archived": false,
-      "pushed_at": "2026-12-10T23:42:58Z",
+      "pushed_at": "2026-12-11T23:56:40Z",
       "default_branch": "main",
       "html_url": "https://github.com/PrefectHQ/fastmcp"
     },
@@ -31,10 +31,10 @@
       "full_name": "strawgate/py-key-value",
       "name": "py-key-value",
       "description": "A pluggable interface for KV Stores",
-      "stars": 83,
-      "forks": 23,
+      "stars": 84,
+      "forks": 24,
       "open_issues": 61,
-      "open_prs": 11,
+      "open_prs": 12,
       "archived": false,
       "pushed_at": "2026-11-19T01:34:34Z",
       "default_branch": "main",
@@ -121,19 +121,19 @@
   ],
   "pypi": {
     "py-key-value-aio": {
-      "last_day": 5654869,
-      "last_week": 35409311,
-      "last_month": 115415410
+      "last_day": 5319065,
+      "last_week": 35846577,
+      "last_month": 117592401
     },
     "strawgate-es-mcp": {
-      "last_day": 1,
-      "last_week": 14,
-      "last_month": 46
+      "last_day": 3,
+      "last_week": 12,
+      "last_month": 43
     }
   },
   "aggregates": {
     "tracked_repos_count": 8,
-    "total_stars_tracked": 29087,
-    "total_stars_all": 239
+    "total_stars_tracked": 29096,
+    "total_stars_all": 241
   }
 }
