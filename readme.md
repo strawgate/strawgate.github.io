@@ -14,6 +14,13 @@ npm run preview  # serve the built output
 npm run stats    # refresh src/data/stats.json from GitHub + PyPI
 ```
 
+## Visual regression
+
+Run `npx playwright install chromium` once, then `npm run test:visual`.
+Playwright builds and captures Home, Writing, Projects, and About at desktop
+and mobile widths. GitHub Actions uploads the full suite to production
+Visualtests on pull requests and `master` pushes.
+
 ## Live stats pipeline
 
 The site reads headline numbers from `src/data/stats.json`, which is refreshed daily by a GitHub Actions workflow. Unlike hardcoded numbers, these stay accurate without manual work.
