@@ -11,6 +11,7 @@ permissions:
 
 jobs:
   visual:
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -19,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          fetch-depth: 201
+          fetch-depth: 0
           persist-credentials: false
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
@@ -29,5 +30,4 @@ jobs:
       - run: npx --no-install playwright install --with-deps chromium
       - run: npm run test:visual
       - name: Upload to production Visualtests
-        if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
         run: npx --no-install visualtests upload test-results/visual --suite pages
