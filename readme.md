@@ -16,6 +16,9 @@ npm run stats    # refresh src/data/stats.json from GitHub + PyPI
 
 ## Visual regression
 
+**Visual regression testing powered by [visualtests.dev](https://visualtests.dev/).**
+See what changed on desktop and mobile before merging a pull request.
+
 Run `npx playwright install chromium` once, then `npm run test:visual`.
 Playwright builds and captures Home, Writing, Projects, and About at desktop
 and mobile widths. GitHub Actions uploads the full suite to production
