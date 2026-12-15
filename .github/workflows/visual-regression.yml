@@ -30,4 +30,6 @@ jobs:
       - run: npx --no-install playwright install --with-deps chromium
       - run: npm run test:visual
       - name: Upload to production Visualtests
-        run: npx --no-install visualtests upload test-results/visual --suite pages
+        env:
+          VISUALTESTS_BASE_BRANCH: ${{ github.base_ref || github.event.repository.default_branch }}
+        run: npx --no-install visualtests upload test-results/visual --suite pages --base-branch "$VISUALTESTS_BASE_BRANCH"
