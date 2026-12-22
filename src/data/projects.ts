@@ -113,7 +113,7 @@ export const projects: Project[] = [
     name: 'Elasticsearch',
     role: 'Contributor',
     description:
-      '2 PRs in ES|QL focused on query planning. I direct the Ingest portfolio, but I still pick up the keyboard where it matters.',
+      'Contributed two pull requests focused on query planning in ES|QL.',
     links: [{ label: 'elastic/elasticsearch', href: 'https://github.com/elastic/elasticsearch' }],
   },
 
