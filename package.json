@@ -21,7 +21,7 @@
   },
   "devDependencies": {
     "@playwright/test": "1.61.1",
-    "@visualtests/cli": "0.1.0",
+    "@visualtests/cli": "0.1.1",
     "@visualtests/playwright": "0.1.0"
   }
 }
