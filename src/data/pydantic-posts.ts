@@ -3,13 +3,40 @@ export interface PydanticPost {
   slug: string;
   published: string;
   readTime: string;
-  category: 'Pydantic AI' | 'Pydantic Logfire';
+  category: 'Pydantic AI' | 'Pydantic Logfire' | 'Engineering';
 }
 
-// Canonical metadata lives at https://pydantic.dev/authors/bill-easton/ and in
-// pydantic/pydantic.dev. Keep this static so a Pydantic outage cannot break the
-// personal-site build; the full-archive link remains current between refreshes.
+// Use Bill Easton's bylines at https://pydantic.dev/articles. Keep the list
+// static so the personal site can build while Pydantic is unavailable.
 export const pydanticPosts: PydanticPost[] = [
+  {
+    title: 'What we found testing OpAMP clients against the spec',
+    slug: 'fleet-opamp-core',
+    published: '2026-11-11',
+    readTime: '6 min',
+    category: 'Pydantic Logfire',
+  },
+  {
+    title: 'Turn down OpenTelemetry noise without a redeploy',
+    slug: 'fleet-hands-on',
+    published: '2026-11-10',
+    readTime: '9 min',
+    category: 'Pydantic Logfire',
+  },
+  {
+    title: 'Manage your telemetry in Logfire, send it anywhere',
+    slug: 'fleet-management-launch',
+    published: '2026-11-09',
+    readTime: '5 min',
+    category: 'Pydantic Logfire',
+  },
+  {
+    title: 'Pydantic runs on RunsOn',
+    slug: 'ai-oh-my-ci',
+    published: '2026-10-16',
+    readTime: '4 min',
+    category: 'Engineering',
+  },
   {
     title: 'The best Langfuse alternatives in 2026, honestly compared',
     slug: 'best-langfuse-alternatives',
@@ -187,8 +214,6 @@ export const pydanticPosts: PydanticPost[] = [
   },
 ];
 
-export const pydanticAuthorUrl = 'https://pydantic.dev/authors/bill-easton/';
-
 export function pydanticPostUrl(slug: string): string {
-  return `https://pydantic.dev/articles/${slug}/`;
+  return `https://pydantic.dev/articles/${slug}`;
 }
