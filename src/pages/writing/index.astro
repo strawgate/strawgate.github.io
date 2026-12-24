@@ -2,7 +2,6 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PydanticWritingList from '../../components/PydanticWritingList.astro';
 import WritingList from '../../components/WritingList.astro';
-import { pydanticAuthorUrl } from '../../data/pydantic-posts';
 ---
 
 <BaseLayout
@@ -36,7 +35,7 @@ import { pydanticAuthorUrl } from '../../data/pydantic-posts';
           <h2>At Pydantic</h2>
           <p>Product notes, launch essays, and practical field guides written for Pydantic.</p>
         </div>
-        <a href={pydanticAuthorUrl} class="meta">Full archive at Pydantic ↗</a>
+        <a href="https://pydantic.dev/articles" class="meta">Pydantic blog ↗</a>
       </div>
       <PydanticWritingList />
     </section>
