@@ -40,7 +40,7 @@ Even calling the adapter's own `close()` at that point wouldn't have helped. It 
 webSocket.close(1000, null);
 ```
 
-The interesting part of the PR is the test. Have the server initiate the close. Wait for the reply. Wait for a second connection. Send an OpAMP message over it and decode it on the server. Then do the equally important thing and make sure that when the *application* tells the client to stop, it stays stopped.
+Have the server initiate the close. Wait for the reply. Wait for a second connection. Send an OpAMP message over it and decode it on the server. Then do the equally important thing and make sure that when the *application* tells the client to stop, it stays stopped.
 
 ## Which parts belong in Rust?
 

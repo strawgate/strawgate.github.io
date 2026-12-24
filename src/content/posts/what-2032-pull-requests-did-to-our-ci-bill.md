@@ -14,8 +14,6 @@ By August 30, the Logfire team at Pydantic had merged 2,032 pull requests that m
 
 Before anyone puts a 5.6x productivity improvement in a slide deck, please consider that I can turn one pull request into five this afternoon and accomplish exactly the same amount of work. Bots accounted for a lot of the activity in our repository.
 
-I can, however, tell you with a fair amount of precision what we paid to find out whether the code worked.
-
 ## The bill
 
 We spent $3,990 on CI in June. In July we spent $10,778. In August we spent **$18,200**.

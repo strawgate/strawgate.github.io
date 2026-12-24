@@ -64,7 +64,7 @@ I'd keep the FastAPI test. I'd also add a few cases where the user message is *i
 
 In the second case I'd be pretty annoyed if the agent walked me through installing the product again. In the third I'd be annoyed if it made me do all the typing.
 
-Having those cases next to one another forces a product decision. What do we expect the agent to know, what can it do, and where does the developer still have to take over? If the answers differ and the inputs to the model are identical, I think we've found some work for the people building the application.
+What do we expect the agent to know, what can it do, and where does the developer still have to take over? If the answers differ and the inputs to the model are identical, I think we've found some work for the people building the application.
 
 ## How to tank your agent's score
 
