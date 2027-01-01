@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T00:03:03.506Z",
+  "generated_at": "2027-01-01T00:03:04.895Z",
   "user": {
     "login": "strawgate",
     "name": "Bill Easton",
@@ -9,21 +9,21 @@
   },
   "prs": {
     "all_time": 3872,
-    "this_year": 3312,
-    "last_year": 475,
-    "year": 2026
+    "this_year": 0,
+    "last_year": 3312,
+    "year": 2027
   },
   "repos": [
     {
       "full_name": "PrefectHQ/fastmcp",
       "name": "fastmcp",
       "description": "🚀 The fast, Pythonic way to build MCP servers and clients.",
-      "stars": 29184,
-      "forks": 2873,
-      "open_issues": 102,
-      "open_prs": 46,
+      "stars": 29190,
+      "forks": 2881,
+      "open_issues": 105,
+      "open_prs": 48,
       "archived": false,
-      "pushed_at": "2026-12-30T23:42:34Z",
+      "pushed_at": "2027-01-01T00:02:45Z",
       "default_branch": "main",
       "html_url": "https://github.com/PrefectHQ/fastmcp"
     },
@@ -121,19 +121,19 @@
   ],
   "pypi": {
     "py-key-value-aio": {
-      "last_day": 5249595,
-      "last_week": 33576770,
-      "last_month": 151061889
+      "last_day": 4332311,
+      "last_week": 32685826,
+      "last_month": 150023407
     },
     "strawgate-es-mcp": {
-      "last_day": 4,
-      "last_week": 45,
+      "last_day": 1,
+      "last_week": 38,
       "last_month": 145
     }
   },
   "aggregates": {
     "tracked_repos_count": 8,
-    "total_stars_tracked": 29334,
+    "total_stars_tracked": 29340,
     "total_stars_all": 240
   }
 }
